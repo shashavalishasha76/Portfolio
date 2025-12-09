@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fbfcfa;
+      --text:#111827;
+      --accent:#2563eb;
+      --card:#f1f5f9;
+      --radius:14px;
+
+      /* contact brand colors */
+      --instagram-gradient: linear-gradient(135deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);
+      --gmail:#d93025;
+      --github:#111827;
+    }
+
+    *{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+    body{background:var(--bg);color:var(--text);}
+
+    /* HEADER */
+    header{
+      width:100%;padding:18px 40px;display:flex;justify-content:space-between;align-items:center;
+      background:#e2e8f0;position:sticky;top:0;z-index:10;
+    }
+    header h2{font-weight:700;color:var(--accent);}
+    nav a{
+      text-decoration:none;color:var(--text);margin-left:18px;font-weight:500;transition:0.3s;
+    }
+    nav a:hover{color:var(--accent);} 
+
+    /* HERO BANNER */
+    .hero{
+      display:flex;justify-content:space-between;align-items:center;padding:60px 40px;flex-wrap:wrap;
+    }
+    .hero-text{max-width:480px;}
+    .hero-text h1{font-size:38px;margin-bottom:10px;font-weight:700;}
+    .hero-text p{margin-top:10px;color:#475569;font-size:16px;line-height:1.6;}
+
+    .hero img{
+      width:260px;height:260px;border-radius:50%;object-fit:cover;background:#ccc;
+    }
+
+    .btn{
+      display:inline-block;margin-top:20px;padding:12px 20px;background:var(--accent);
+      color:white;text-decoration:none;border-radius:var(--radius);font-weight:600;
+    }
+
+    /* ABOUT */
+    section{padding:60px 40px;}
+    h2{font-size:28px;margin-bottom:18px;}
+
+    .card{
+      background:var(--card);padding:20px;border-radius:var(--radius);
+      box-shadow:0 0 10px rgba(0,0,0,0.06);
+    }
+
+    /* SKILLS */
+    .skills-grid{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:20px;
+    }
+    .skill{
+      padding:12px;background:#ffffff;border-radius:var(--radius);
+      text-align:center;font-weight:600;border:1px solid #cbd5e1;
+    }
+
+    /* PROJECTS */
+    .projects{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;
+    }
+    .project{
+      background:white;padding:18px;border-radius:var(--radius);
+      border:1px solid #d1d5db;transition:0.3s;
+    }
+    .project:hover{border-color:var(--accent);} 
+
+    /* CONTACT */
+    form{display:flex;flex-direction:column;gap:14px;max-width:400px;margin-top:10px;background:transparent}
+    input,textarea{
+      padding:12px;border-radius:var(--radius);
+      border:1px solid #cbd5e1;font-size:15px;background:white;
+    }
+    button{
+      padding:12px;background:var(--accent);color:white;border-radius:var(--radius);
+      border:none;font-size:16px;font-weight:600;cursor:pointer;
+    }
+
+    /* Contact buttons with color visualization */
+    .contact-grid{display:flex;gap:12px;align-items:center}
+    .contact-btn{
+      display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;
+      padding:12px 16px;border-radius:12px;color:white;text-decoration:none;font-weight:700;min-width:160px;
+      box-shadow:0 6px 18px rgba(16,24,40,0.08);transition:transform .16s ease,box-shadow .16s ease;
+    }
+    .contact-btn .hint{font-weight:600;opacity:0.9;font-size:13px}
+    .contact-btn:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(16,24,40,0.12)}
+
+    .contact-btn.instagram{background:var(--instagram-gradient);color:white}
+    .contact-btn.gmail{background:var(--gmail);color:white}
+    .contact-btn.github{background:var(--github);color:white}
+
+    footer{
+      text-align:center;padding:18px;background:#e2e8f0;margin-top:40px;color:#475569;font-size:14px;
+    }
+
+    /* responsive tweaks */
+    @media (max-width:760px){
+      .hero{padding:28px}
+      .hero img{width:180px;height:180px}
+      header{padding:12px 18px}
+      section{padding:28px 18px}
+      .contact-grid{flex-direction:column;align-items:stretch}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>Shashavali</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-text">
+    <h1>Hello! I'm <span style="color:var(--accent)">Shashavali</span></h1>
+    <p>Frontend Developer passionate about clean UI, responsive design and modern web development.</p>
+    <a href="#contact" class="btn">Hire Me</a>
+  </div>
+
+<img src="profile.jpg" alt="shashavali">
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>I am a tech enthusiast and web developer who enjoys learning new tools, building projects, and solving real-world design problems.</p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">Git & GitHub</div>
+    <div class="skill">Responsive Design</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project">Portfolio Design</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p style="margin-bottom:12px;color:#475569">Prefer quick contact? Use the buttons below or send a message using the form.</p>
+
+  <div class="card" style="display:flex;flex-direction:column;gap:14px">
+    <div class="contact-grid" style="display:flex;gap:10px;flex-wrap:wrap">
+      <a class="contact-btn instagram" href="https://www.instagram.com/shashaaa____sp?igsh=Nmh3cWxxdmpoYmV3" target="_blank" rel="noopener" aria-label="Instagram">
+        📸 Instagram
+        <div class="hint">@shasha</div>
+      </a>
+
+      <a class="contact-btn gmail" href="mailto:shashavalishasha76@gmail.com" aria-label="Email Gmail">
+        ✉️ Gmail
+        <div class="hint">shasha@gmail.com</div>
+      </a>
+
+      <a class="contact-btn github" href="https://github.com/shashavali76" target="_blank" rel="noopener" aria-label="GitHub">
+        🐙 GitHub
+        <div class="hint">github.com/shashavali</div>
+      </a>
+    </div>
+
+    <form onsubmit="event.preventDefault(); alert('Message sent (demo) — replace with real handler')">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div style="margin-top:4px;color:#475569;font-size:13px">Tip: The colored buttons above use CSS to visually identify each contact method (Instagram gradient, Gmail red, GitHub dark).</div>
+  </div>
+</section>
+
+<footer>© 2025 Your Name — All rights reserved.</footer>
+
+</body>
+</html>
